@@ -1,11 +1,11 @@
 # 7a) Implementation of go-back-n protocol-Sliding Window
 Implementation of Go-Back-N Protocol – Sliding Window
 
-##🎯 Aim
+## 🎯 Aim
 
 To write and execute a program for the Go-Back-N protocol using the sliding window technique.
 
-##🛠️ Equipments Required
+## 🛠️ Equipments Required
 
 • 	Personal Computer
 
@@ -25,7 +25,7 @@ Add: netproto and pthread
 • 	Error rate
 7. 	Choose the file and verify the Go-Back-N protocol operation.
 
-##💻 Program
+## 💻 Program
 
 #include <stdio.h>
 
@@ -66,10 +66,10 @@ void main() {
 
     printf("\nAll frames sent successfully.\n");
 }
-##🖥️  Output
+## 🖥️  Output
 <img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/5dfff5d0-f1a9-4a19-867f-86d28665df0f" />
 
 
-##✅ Result
+## ✅ Result
 
 Thus, the Go-Back-N protocol using the sliding window technique was successfully implemented and verified.
