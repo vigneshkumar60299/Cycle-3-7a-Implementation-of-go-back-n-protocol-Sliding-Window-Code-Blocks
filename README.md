@@ -66,8 +66,9 @@ void main() {
 
     printf("\nAll frames sent successfully.\n");
 }
-🖥️ Sample Output
-<img width="1210" height="984" alt="code block 1" src="https://github.com/user-attachments/assets/e8e4b6d8-7bb3-454e-8e02-6349c08a432a" />
+🖥️  Output
+<img width="1917" height="1012" alt="image" src="https://github.com/user-attachments/assets/5dfff5d0-f1a9-4a19-867f-86d28665df0f" />
+
 
 ✅ Result
 
